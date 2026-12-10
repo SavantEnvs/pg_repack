@@ -1,0 +1,6 @@
+--dry-run
+--table=public.foo
+--no-order
+--jobs=4
+-d
+mydb

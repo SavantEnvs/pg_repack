@@ -1,0 +1,9 @@
+project: savantenvs/pg_repack
+target: fuzz_functions
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_functions/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pg/bin/fuzz_functions
+    libfuzzer: true
+    timeout: 10

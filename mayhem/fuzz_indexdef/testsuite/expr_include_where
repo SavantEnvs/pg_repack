@@ -1,0 +1,1 @@
+(lower(b) COLLATE "C" text_pattern_ops, c) INCLUDE (d) WITH (fillfactor = 50) WHERE a > 0

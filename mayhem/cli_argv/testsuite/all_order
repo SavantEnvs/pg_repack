@@ -1,0 +1,6 @@
+-a
+--wait-timeout=60
+--no-kill-backend
+--elevel=DEBUG
+-o
+id,name

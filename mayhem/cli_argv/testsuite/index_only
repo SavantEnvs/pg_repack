@@ -1,0 +1,5 @@
+--index=public.i1
+--index=public.i2
+--tablespace=fast
+--moveidx
+-x

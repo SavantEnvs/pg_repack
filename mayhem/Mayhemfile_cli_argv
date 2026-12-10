@@ -1,0 +1,9 @@
+project: savantenvs/pg_repack
+target: cli_argv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli_argv/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pg/bin/cli_argv @@
+    afl: true
+    timeout: 5

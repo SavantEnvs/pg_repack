@@ -1,0 +1,7 @@
+--switch-threshold=100
+--apply-count=1000
+-Z
+-k
+--schema=s1
+-c
+s2
