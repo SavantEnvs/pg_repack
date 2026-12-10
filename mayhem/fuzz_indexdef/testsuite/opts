@@ -1,0 +1,1 @@
+(c, d DESC) WITH (deduplicate_items = off, fillfactor = 70)

@@ -1,0 +1,9 @@
+project: savantenvs/pg_repack
+target: fuzz_indexdef
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_indexdef/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pg/bin/fuzz_indexdef
+    libfuzzer: true
+    timeout: 10

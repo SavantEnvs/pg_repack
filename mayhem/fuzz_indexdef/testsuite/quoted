@@ -1,0 +1,1 @@
+("Quoted ""Col""" DESC NULLS FIRST, d COLLATE "C" ASC) TABLESPACE pg_default
